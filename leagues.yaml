@@ -1,0 +1,921 @@
+# ============================================================
+# SSTATS.NET - EXPANDED LEAGUES (free tier)
+# Total: 724 leagues | All enabled: true
+# Set enabled: false on any league you want to skip
+# ============================================================
+
+leagues:
+  # --- Albania ---
+  - {name: "1st Division", id: 311, country: "Albania", slug: "albania_1st_division", enabled: true}
+  - {name: "Superliga", id: 310, country: "Albania", slug: "albania_superliga", enabled: true}
+  # --- Algeria ---
+  - {name: "Coupe Nationale", id: 514, country: "Algeria", slug: "algeria_coupe_nationale", enabled: true}
+  - {name: "Coupe de la Ligue", id: 832, country: "Algeria", slug: "algeria_coupe_de_la_ligue", enabled: true}
+  - {name: "Ligue 1", id: 186, country: "Algeria", slug: "algeria_ligue_1", enabled: true}
+  - {name: "Ligue 2", id: 187, country: "Algeria", slug: "algeria_ligue_2", enabled: true}
+  # --- Andorra ---
+  - {name: "1a Divisió", id: 312, country: "Andorra", slug: "andorra_1a_divisió", enabled: true}
+  - {name: "2a Divisió", id: 313, country: "Andorra", slug: "andorra_2a_divisió", enabled: true}
+  # --- Angola ---
+  - {name: "Girabola", id: 397, country: "Angola", slug: "angola_girabola", enabled: true}
+  # --- Antigua-And-Barbuda ---
+  - {name: "Premier Division", id: 1048, country: "Antigua-And-Barbuda", slug: "antigua_and_barbuda_premier_division", enabled: true}
+  # --- Argentina ---
+  - {name: "Liga Profesional Argentina", id: 128, country: "Argentina", slug: "argentina_liga_profesional_argentina", enabled: true}
+  - {name: "Primera B Metropolitana", id: 131, country: "Argentina", slug: "argentina_primera_b_metropolitana", enabled: true}
+  - {name: "Primera C", id: 132, country: "Argentina", slug: "argentina_primera_c", enabled: true}
+  - {name: "Primera D", id: 133, country: "Argentina", slug: "argentina_primera_d", enabled: true}
+  - {name: "Primera Nacional", id: 129, country: "Argentina", slug: "argentina_primera_nacional", enabled: true}
+  - {name: "Super Copa", id: 810, country: "Argentina", slug: "argentina_super_copa", enabled: true}
+  - {name: "Super Copa International", id: 1178, country: "Argentina", slug: "argentina_super_copa_international", enabled: true}
+  - {name: "Torneo Federal A", id: 134, country: "Argentina", slug: "argentina_torneo_federal_a", enabled: true}
+  - {name: "Trofeo de Campeones de la Superliga", id: 517, country: "Argentina", slug: "argentina_trofeo_de_campeones_de_la_superliga", enabled: true}
+  # --- Armenia ---
+  - {name: "First League", id: 343, country: "Armenia", slug: "armenia_first_league", enabled: true}
+  - {name: "Premier League", id: 342, country: "Armenia", slug: "armenia_premier_league", enabled: true}
+  # --- Aruba ---
+  - {name: "Division di Honor", id: 421, country: "Aruba", slug: "aruba_division_di_honor", enabled: true}
+  # --- Australia ---
+  - {name: "A-League", id: 188, country: "Australia", slug: "australia_a_league", enabled: true}
+  - {name: "Australian Championship", id: 1202, country: "Australia", slug: "australia_australian_championship", enabled: true}
+  - {name: "Brisbane Premier League", id: 191, country: "Australia", slug: "australia_brisbane_premier_league", enabled: true}
+  - {name: "Capital Territory NPL", id: 189, country: "Australia", slug: "australia_capital_territory_npl", enabled: true}
+  - {name: "Capital Territory NPL 2", id: 1092, country: "Australia", slug: "australia_capital_territory_npl_2", enabled: true}
+  - {name: "NNSW League 1", id: 1090, country: "Australia", slug: "australia_nnsw_league_1", enabled: true}
+  - {name: "New South Wales NPL", id: 192, country: "Australia", slug: "australia_new_south_wales_npl", enabled: true}
+  - {name: "New South Wales NPL 2", id: 835, country: "Australia", slug: "australia_new_south_wales_npl_2", enabled: true}
+  - {name: "Northern NSW NPL", id: 481, country: "Australia", slug: "australia_northern_nsw_npl", enabled: true}
+  - {name: "Northern Territory Premier League", id: 193, country: "Australia", slug: "australia_northern_territory_premier_league", enabled: true}
+  - {name: "Queensland NPL", id: 482, country: "Australia", slug: "australia_queensland_npl", enabled: true}
+  - {name: "Queensland Premier League", id: 833, country: "Australia", slug: "australia_queensland_premier_league", enabled: true}
+  - {name: "South Australia NPL", id: 194, country: "Australia", slug: "australia_south_australia_npl", enabled: true}
+  - {name: "South Australia State League 1", id: 834, country: "Australia", slug: "australia_south_australia_state_league_1", enabled: true}
+  - {name: "Tasmania NPL", id: 648, country: "Australia", slug: "australia_tasmania_npl", enabled: true}
+  - {name: "Tasmania Northern Championship", id: 1091, country: "Australia", slug: "australia_tasmania_northern_championship", enabled: true}
+  - {name: "Tasmania Southern Championship", id: 1093, country: "Australia", slug: "australia_tasmania_southern_championship", enabled: true}
+  - {name: "Victoria NPL", id: 195, country: "Australia", slug: "australia_victoria_npl", enabled: true}
+  - {name: "Victoria NPL 2", id: 836, country: "Australia", slug: "australia_victoria_npl_2", enabled: true}
+  - {name: "Victoria Premier League 2", id: 1226, country: "Australia", slug: "australia_victoria_premier_league_2", enabled: true}
+  - {name: "Western Australia NPL", id: 196, country: "Australia", slug: "australia_western_australia_npl", enabled: true}
+  - {name: "Western Australia State League 1", id: 1094, country: "Australia", slug: "australia_western_australia_state_league_1", enabled: true}
+  # --- Austria ---
+  - {name: "2. Liga", id: 219, country: "Austria", slug: "austria_2_liga", enabled: true}
+  - {name: "Bundesliga", id: 218, country: "Austria", slug: "austria_bundesliga", enabled: true}
+  # --- Azerbaidjan ---
+  - {name: "Birinci Dasta", id: 418, country: "Azerbaidjan", slug: "azerbaidjan_birinci_dasta", enabled: true}
+  - {name: "Premyer Liqa", id: 419, country: "Azerbaidjan", slug: "azerbaidjan_premyer_liqa", enabled: true}
+  # --- Bahrain ---
+  - {name: "Premier League", id: 417, country: "Bahrain", slug: "bahrain_premier_league", enabled: true}
+  # --- Bangladesh ---
+  - {name: "Premier League", id: 398, country: "Bangladesh", slug: "bangladesh_premier_league", enabled: true}
+  # --- Barbados ---
+  - {name: "Premier League", id: 422, country: "Barbados", slug: "barbados_premier_league", enabled: true}
+  # --- Belarus ---
+  - {name: "1. Division", id: 117, country: "Belarus", slug: "belarus_1_division", enabled: true}
+  - {name: "2. Division", id: 118, country: "Belarus", slug: "belarus_2_division", enabled: true}
+  - {name: "Premier League", id: 116, country: "Belarus", slug: "belarus_premier_league", enabled: true}
+  # --- Belgium ---
+  - {name: "Challenger Pro League", id: 145, country: "Belgium", slug: "belgium_challenger_pro_league", enabled: true}
+  - {name: "Jupiler Pro League", id: 144, country: "Belgium", slug: "belgium_jupiler_pro_league", enabled: true}
+  - {name: "Provincial - Antwerpen", id: 153, country: "Belgium", slug: "belgium_provincial_antwerpen", enabled: true}
+  - {name: "Provincial - Brabant ACFF", id: 691, country: "Belgium", slug: "belgium_provincial_brabant_acff", enabled: true}
+  - {name: "Provincial - Brabant VFV", id: 154, country: "Belgium", slug: "belgium_provincial_brabant_vfv", enabled: true}
+  - {name: "Provincial - Hainaut", id: 155, country: "Belgium", slug: "belgium_provincial_hainaut", enabled: true}
+  - {name: "Provincial - Liege", id: 156, country: "Belgium", slug: "belgium_provincial_liege", enabled: true}
+  - {name: "Provincial - Limburg", id: 157, country: "Belgium", slug: "belgium_provincial_limburg", enabled: true}
+  - {name: "Provincial - Luxembourg", id: 158, country: "Belgium", slug: "belgium_provincial_luxembourg", enabled: true}
+  - {name: "Provincial - Namur", id: 159, country: "Belgium", slug: "belgium_provincial_namur", enabled: true}
+  - {name: "Provincial - Oost-Vlaanderen", id: 160, country: "Belgium", slug: "belgium_provincial_oost_vlaanderen", enabled: true}
+  - {name: "Provincial - West-Vlaanderen", id: 161, country: "Belgium", slug: "belgium_provincial_west_vlaanderen", enabled: true}
+  # --- Belize ---
+  - {name: "Premier League", id: 416, country: "Belize", slug: "belize_premier_league", enabled: true}
+  # --- Benin ---
+  - {name: "Championnat National", id: 415, country: "Benin", slug: "benin_championnat_national", enabled: true}
+  # --- Bermuda ---
+  - {name: "Premier League", id: 414, country: "Bermuda", slug: "bermuda_premier_league", enabled: true}
+  # --- Bhutan ---
+  - {name: "Premier League", id: 1031, country: "Bhutan", slug: "bhutan_premier_league", enabled: true}
+  - {name: "Super League", id: 413, country: "Bhutan", slug: "bhutan_super_league", enabled: true}
+  # --- Bolivia ---
+  - {name: "Nacional B", id: 710, country: "Bolivia", slug: "bolivia_nacional_b", enabled: true}
+  - {name: "Primera División", id: 344, country: "Bolivia", slug: "bolivia_primera_división", enabled: true}
+  - {name: "Torneo Amistoso de Verano", id: 1172, country: "Bolivia", slug: "bolivia_torneo_amistoso_de_verano", enabled: true}
+  # --- Bosnia ---
+  - {name: "1st League - FBiH", id: 316, country: "Bosnia", slug: "bosnia_1st_league_fbih", enabled: true}
+  - {name: "1st League - RS", id: 317, country: "Bosnia", slug: "bosnia_1st_league_rs", enabled: true}
+  - {name: "Premijer Liga", id: 315, country: "Bosnia", slug: "bosnia_premijer_liga", enabled: true}
+  # --- Botswana ---
+  - {name: "Premier League", id: 412, country: "Botswana", slug: "botswana_premier_league", enabled: true}
+  # --- Brazil ---
+  - {name: "Acreano", id: 520, country: "Brazil", slug: "brazil_acreano", enabled: true}
+  - {name: "Alagoano", id: 77, country: "Brazil", slug: "brazil_alagoano", enabled: true}
+  - {name: "Alagoano - 2", id: 1146, country: "Brazil", slug: "brazil_alagoano_2", enabled: true}
+  - {name: "Amapaense", id: 521, country: "Brazil", slug: "brazil_amapaense", enabled: true}
+  - {name: "Amazonense", id: 522, country: "Brazil", slug: "brazil_amazonense", enabled: true}
+  - {name: "Amazonense - 2", id: 1134, country: "Brazil", slug: "brazil_amazonense_2", enabled: true}
+  - {name: "Baiano - 1", id: 602, country: "Brazil", slug: "brazil_baiano_1", enabled: true}
+  - {name: "Baiano - 2", id: 613, country: "Brazil", slug: "brazil_baiano_2", enabled: true}
+  - {name: "Brasileiro de Aspirantes", id: 741, country: "Brazil", slug: "brazil_brasileiro_de_aspirantes", enabled: true}
+  - {name: "Brasiliense", id: 610, country: "Brazil", slug: "brazil_brasiliense", enabled: true}
+  - {name: "Brasiliense B", id: 1141, country: "Brazil", slug: "brazil_brasiliense_b", enabled: true}
+  - {name: "Capixaba", id: 611, country: "Brazil", slug: "brazil_capixaba", enabled: true}
+  - {name: "Capixaba B", id: 1147, country: "Brazil", slug: "brazil_capixaba_b", enabled: true}
+  - {name: "Carioca - 1", id: 624, country: "Brazil", slug: "brazil_carioca_1", enabled: true}
+  - {name: "Carioca - 2", id: 625, country: "Brazil", slug: "brazil_carioca_2", enabled: true}
+  - {name: "Carioca A2", id: 851, country: "Brazil", slug: "brazil_carioca_a2", enabled: true}
+  - {name: "Carioca B2", id: 1155, country: "Brazil", slug: "brazil_carioca_b2", enabled: true}
+  - {name: "Carioca C", id: 1106, country: "Brazil", slug: "brazil_carioca_c", enabled: true}
+  - {name: "Catarinense - 1", id: 604, country: "Brazil", slug: "brazil_catarinense_1", enabled: true}
+  - {name: "Catarinense - 2", id: 936, country: "Brazil", slug: "brazil_catarinense_2", enabled: true}
+  - {name: "Catarinense - 3", id: 1154, country: "Brazil", slug: "brazil_catarinense_3", enabled: true}
+  - {name: "Cearense - 1", id: 609, country: "Brazil", slug: "brazil_cearense_1", enabled: true}
+  - {name: "Cearense - 2", id: 620, country: "Brazil", slug: "brazil_cearense_2", enabled: true}
+  - {name: "Cearense - 3", id: 1124, country: "Brazil", slug: "brazil_cearense_3", enabled: true}
+  - {name: "Gaúcho - 1", id: 477, country: "Brazil", slug: "brazil_gaúcho_1", enabled: true}
+  - {name: "Gaúcho - 2", id: 478, country: "Brazil", slug: "brazil_gaúcho_2", enabled: true}
+  - {name: "Gaúcho - 3", id: 1150, country: "Brazil", slug: "brazil_gaúcho_3", enabled: true}
+  - {name: "Goiano - 1", id: 628, country: "Brazil", slug: "brazil_goiano_1", enabled: true}
+  - {name: "Goiano - 2", id: 1030, country: "Brazil", slug: "brazil_goiano_2", enabled: true}
+  - {name: "Goiano - 3", id: 1133, country: "Brazil", slug: "brazil_goiano_3", enabled: true}
+  - {name: "Maranhense", id: 608, country: "Brazil", slug: "brazil_maranhense", enabled: true}
+  - {name: "Maranhense - 2", id: 1148, country: "Brazil", slug: "brazil_maranhense_2", enabled: true}
+  - {name: "Matogrossense", id: 630, country: "Brazil", slug: "brazil_matogrossense", enabled: true}
+  - {name: "Matogrossense 2", id: 1096, country: "Brazil", slug: "brazil_matogrossense_2", enabled: true}
+  - {name: "Mineiro - 1", id: 629, country: "Brazil", slug: "brazil_mineiro_1", enabled: true}
+  - {name: "Mineiro - 2", id: 619, country: "Brazil", slug: "brazil_mineiro_2", enabled: true}
+  - {name: "Mineiro - 3", id: 1142, country: "Brazil", slug: "brazil_mineiro_3", enabled: true}
+  - {name: "Paraense", id: 627, country: "Brazil", slug: "brazil_paraense", enabled: true}
+  - {name: "Paraense A3", id: 1115, country: "Brazil", slug: "brazil_paraense_a3", enabled: true}
+  - {name: "Paraense B1", id: 1145, country: "Brazil", slug: "brazil_paraense_b1", enabled: true}
+  - {name: "Paraibano", id: 603, country: "Brazil", slug: "brazil_paraibano", enabled: true}
+  - {name: "Paraibano 2", id: 1037, country: "Brazil", slug: "brazil_paraibano_2", enabled: true}
+  - {name: "Paranaense - 1", id: 606, country: "Brazil", slug: "brazil_paranaense_1", enabled: true}
+  - {name: "Paranaense - 2", id: 614, country: "Brazil", slug: "brazil_paranaense_2", enabled: true}
+  - {name: "Paranaense - 3", id: 1138, country: "Brazil", slug: "brazil_paranaense_3", enabled: true}
+  - {name: "Paulista - A1", id: 475, country: "Brazil", slug: "brazil_paulista_a1", enabled: true}
+  - {name: "Paulista - A2", id: 476, country: "Brazil", slug: "brazil_paulista_a2", enabled: true}
+  - {name: "Paulista - A3", id: 605, country: "Brazil", slug: "brazil_paulista_a3", enabled: true}
+  - {name: "Paulista - A4", id: 1062, country: "Brazil", slug: "brazil_paulista_a4", enabled: true}
+  - {name: "Paulista Série B", id: 1098, country: "Brazil", slug: "brazil_paulista_série_b", enabled: true}
+  - {name: "Pernambucano - 1", id: 622, country: "Brazil", slug: "brazil_pernambucano_1", enabled: true}
+  - {name: "Pernambucano - 2", id: 1125, country: "Brazil", slug: "brazil_pernambucano_2", enabled: true}
+  - {name: "Pernambucano - 3", id: 1151, country: "Brazil", slug: "brazil_pernambucano_3", enabled: true}
+  - {name: "Piauiense", id: 621, country: "Brazil", slug: "brazil_piauiense", enabled: true}
+  - {name: "Piauiense - 2", id: 1203, country: "Brazil", slug: "brazil_piauiense_2", enabled: true}
+  - {name: "Potiguar", id: 616, country: "Brazil", slug: "brazil_potiguar", enabled: true}
+  - {name: "Potiguar - 2", id: 1149, country: "Brazil", slug: "brazil_potiguar_2", enabled: true}
+  - {name: "Recopa Catarinense", id: 1059, country: "Brazil", slug: "brazil_recopa_catarinense", enabled: true}
+  - {name: "Rondoniense", id: 615, country: "Brazil", slug: "brazil_rondoniense", enabled: true}
+  - {name: "Rondoniense - 2", id: 1204, country: "Brazil", slug: "brazil_rondoniense_2", enabled: true}
+  - {name: "Roraimense", id: 607, country: "Brazil", slug: "brazil_roraimense", enabled: true}
+  - {name: "Sergipano", id: 626, country: "Brazil", slug: "brazil_sergipano", enabled: true}
+  - {name: "Sergipano - 2", id: 1135, country: "Brazil", slug: "brazil_sergipano_2", enabled: true}
+  - {name: "Serie A", id: 71, country: "Brazil", slug: "brazil_serie_a", enabled: true}
+  - {name: "Serie B", id: 72, country: "Brazil", slug: "brazil_serie_b", enabled: true}
+  - {name: "Serie C", id: 75, country: "Brazil", slug: "brazil_serie_c", enabled: true}
+  - {name: "Serie D", id: 76, country: "Brazil", slug: "brazil_serie_d", enabled: true}
+  - {name: "Sul-Matogrossense", id: 623, country: "Brazil", slug: "brazil_sul_matogrossense", enabled: true}
+  - {name: "Supercopa do Brasil", id: 632, country: "Brazil", slug: "brazil_supercopa_do_brasil", enabled: true}
+  - {name: "Tocantinense", id: 631, country: "Brazil", slug: "brazil_tocantinense", enabled: true}
+  # --- Bulgaria ---
+  - {name: "First League", id: 172, country: "Bulgaria", slug: "bulgaria_first_league", enabled: true}
+  - {name: "Second League", id: 173, country: "Bulgaria", slug: "bulgaria_second_league", enabled: true}
+  # --- Burkina-Faso ---
+  - {name: "Ligue 1", id: 423, country: "Burkina-Faso", slug: "burkina_faso_ligue_1", enabled: true}
+  # --- Burundi ---
+  - {name: "Ligue A", id: 566, country: "Burundi", slug: "burundi_ligue_a", enabled: true}
+  # --- Cambodia ---
+  - {name: "C-League", id: 410, country: "Cambodia", slug: "cambodia_c_league", enabled: true}
+  # --- Cameroon ---
+  - {name: "Elite One", id: 411, country: "Cameroon", slug: "cameroon_elite_one", enabled: true}
+  - {name: "Elite Two", id: 813, country: "Cameroon", slug: "cameroon_elite_two", enabled: true}
+  # --- Canada ---
+  - {name: "Canadian Championship", id: 259, country: "Canada", slug: "canada_canadian_championship", enabled: true}
+  - {name: "Canadian Premier League", id: 479, country: "Canada", slug: "canada_canadian_premier_league", enabled: true}
+  - {name: "Canadian Soccer League", id: 258, country: "Canada", slug: "canada_canadian_soccer_league", enabled: true}
+  - {name: "League 1 Ontario", id: 923, country: "Canada", slug: "canada_league_1_ontario", enabled: true}
+  - {name: "Northern Super League", id: 1182, country: "Canada", slug: "canada_northern_super_league", enabled: true}
+  - {name: "Pacific Coast Soccer League", id: 260, country: "Canada", slug: "canada_pacific_coast_soccer_league", enabled: true}
+  # --- Chile ---
+  - {name: "Primera B", id: 266, country: "Chile", slug: "chile_primera_b", enabled: true}
+  - {name: "Primera División", id: 265, country: "Chile", slug: "chile_primera_división", enabled: true}
+  - {name: "Segunda División", id: 711, country: "Chile", slug: "chile_segunda_división", enabled: true}
+  # --- China ---
+  - {name: "League One", id: 170, country: "China", slug: "china_league_one", enabled: true}
+  - {name: "League Two", id: 929, country: "China", slug: "china_league_two", enabled: true}
+  - {name: "Super League", id: 169, country: "China", slug: "china_super_league", enabled: true}
+  # --- Chinese-Taipei ---
+  - {name: "Taiwan Football Premier League", id: 589, country: "Chinese-Taipei", slug: "chinese_taipei_taiwan_football_premier_league", enabled: true}
+  # --- Colombia ---
+  - {name: "Primera A", id: 239, country: "Colombia", slug: "colombia_primera_a", enabled: true}
+  - {name: "Primera B", id: 240, country: "Colombia", slug: "colombia_primera_b", enabled: true}
+  - {name: "Superliga", id: 713, country: "Colombia", slug: "colombia_superliga", enabled: true}
+  # --- Congo ---
+  - {name: "Ligue 1", id: 844, country: "Congo", slug: "congo_ligue_1", enabled: true}
+  # --- Congo-DR ---
+  - {name: "Ligue 1", id: 424, country: "Congo-DR", slug: "congo_dr_ligue_1", enabled: true}
+  # --- Costa-Rica ---
+  - {name: "Liga de Ascenso", id: 163, country: "Costa-Rica", slug: "costa_rica_liga_de_ascenso", enabled: true}
+  - {name: "Primera División", id: 162, country: "Costa-Rica", slug: "costa_rica_primera_división", enabled: true}
+  - {name: "Recopa", id: 1167, country: "Costa-Rica", slug: "costa_rica_recopa", enabled: true}
+  - {name: "Supercopa", id: 864, country: "Costa-Rica", slug: "costa_rica_supercopa", enabled: true}
+  # --- Croatia ---
+  - {name: "First NL", id: 211, country: "Croatia", slug: "croatia_first_nl", enabled: true}
+  - {name: "HNL", id: 210, country: "Croatia", slug: "croatia_hnl", enabled: true}
+  - {name: "Second NL", id: 946, country: "Croatia", slug: "croatia_second_nl", enabled: true}
+  - {name: "Third NL - Istok", id: 213, country: "Croatia", slug: "croatia_third_nl_istok", enabled: true}
+  - {name: "Third NL - Jug", id: 214, country: "Croatia", slug: "croatia_third_nl_jug", enabled: true}
+  - {name: "Third NL - Sjever", id: 215, country: "Croatia", slug: "croatia_third_nl_sjever", enabled: true}
+  - {name: "Third NL - Sredite", id: 216, country: "Croatia", slug: "croatia_third_nl_sredite", enabled: true}
+  - {name: "Third NL - Zapad", id: 217, country: "Croatia", slug: "croatia_third_nl_zapad", enabled: true}
+  # --- Cuba ---
+  - {name: "Primera Division", id: 907, country: "Cuba", slug: "cuba_primera_division", enabled: true}
+  # --- Curacao ---
+  - {name: "Curaçao Sekshon Pagá", id: 642, country: "Curacao", slug: "curacao_curaçao_sekshon_pagá", enabled: true}
+  # --- Cyprus ---
+  - {name: "1. Division", id: 318, country: "Cyprus", slug: "cyprus_1_division", enabled: true}
+  - {name: "2. Division", id: 319, country: "Cyprus", slug: "cyprus_2_division", enabled: true}
+  - {name: "3. Division", id: 320, country: "Cyprus", slug: "cyprus_3_division", enabled: true}
+  # --- Czech-Republic ---
+  - {name: "3. liga - CFL A", id: 348, country: "Czech-Republic", slug: "czech_republic_3_liga_cfl_a", enabled: true}
+  - {name: "3. liga - CFL B", id: 685, country: "Czech-Republic", slug: "czech_republic_3_liga_cfl_b", enabled: true}
+  - {name: "3. liga - MSFL", id: 349, country: "Czech-Republic", slug: "czech_republic_3_liga_msfl", enabled: true}
+  - {name: "Czech Liga", id: 345, country: "Czech-Republic", slug: "czech_republic_czech_liga", enabled: true}
+  - {name: "FNL", id: 346, country: "Czech-Republic", slug: "czech_republic_fnl", enabled: true}
+  - {name: "Tipsport Liga", id: 1211, country: "Czech-Republic", slug: "czech_republic_tipsport_liga", enabled: true}
+  # --- Denmark ---
+  - {name: "1. Division", id: 120, country: "Denmark", slug: "denmark_1_division", enabled: true}
+  - {name: "2. Division", id: 122, country: "Denmark", slug: "denmark_2_division", enabled: true}
+  - {name: "2nd Division - Group 2", id: 123, country: "Denmark", slug: "denmark_2nd_division_group_2", enabled: true}
+  - {name: "3. Division", id: 862, country: "Denmark", slug: "denmark_3_division", enabled: true}
+  - {name: "DBU Pokalen", id: 121, country: "Denmark", slug: "denmark_dbu_pokalen", enabled: true}
+  - {name: "Denmark Series - Group 1", id: 124, country: "Denmark", slug: "denmark_denmark_series_group_1", enabled: true}
+  - {name: "Denmark Series - Group 2", id: 125, country: "Denmark", slug: "denmark_denmark_series_group_2", enabled: true}
+  - {name: "Denmark Series - Group 3", id: 126, country: "Denmark", slug: "denmark_denmark_series_group_3", enabled: true}
+  - {name: "Denmark Series - Group 4", id: 127, country: "Denmark", slug: "denmark_denmark_series_group_4", enabled: true}
+  - {name: "Kvindeliga", id: 638, country: "Denmark", slug: "denmark_kvindeliga", enabled: true}
+  - {name: "Superliga", id: 119, country: "Denmark", slug: "denmark_superliga", enabled: true}
+  # --- Dominican-Republic ---
+  - {name: "Liga Mayor", id: 759, country: "Dominican-Republic", slug: "dominican_republic_liga_mayor", enabled: true}
+  # --- Ecuador ---
+  - {name: "Liga Pro", id: 242, country: "Ecuador", slug: "ecuador_liga_pro", enabled: true}
+  - {name: "Liga Pro Serie B", id: 243, country: "Ecuador", slug: "ecuador_liga_pro_serie_b", enabled: true}
+  - {name: "Supercopa de Ecuador", id: 853, country: "Ecuador", slug: "ecuador_supercopa_de_ecuador", enabled: true}
+  # --- Egypt ---
+  - {name: "Premier League", id: 233, country: "Egypt", slug: "egypt_premier_league", enabled: true}
+  - {name: "Second League", id: 887, country: "Egypt", slug: "egypt_second_league", enabled: true}
+  # --- El-Salvador ---
+  - {name: "Primera Division", id: 370, country: "El-Salvador", slug: "el_salvador_primera_division", enabled: true}
+  # --- England ---
+  - {name: "Championship", id: 40, country: "England", slug: "england_championship", enabled: true}
+  - {name: "Community Shield", id: 528, country: "England", slug: "england_community_shield", enabled: true}
+  - {name: "EFL Trophy", id: 46, country: "England", slug: "england_efl_trophy", enabled: true}
+  - {name: "FA Trophy", id: 47, country: "England", slug: "england_fa_trophy", enabled: true}
+  - {name: "FA WSL", id: 44, country: "England", slug: "england_fa_wsl", enabled: true}
+  - {name: "League One", id: 41, country: "England", slug: "england_league_one", enabled: true}
+  - {name: "League Two", id: 42, country: "England", slug: "england_league_two", enabled: true}
+  - {name: "National League", id: 43, country: "England", slug: "england_national_league", enabled: true}
+  - {name: "National League - North", id: 50, country: "England", slug: "england_national_league_north", enabled: true}
+  - {name: "National League - South", id: 51, country: "England", slug: "england_national_league_south", enabled: true}
+  - {name: "Non League Div One - Isthmian North", id: 52, country: "England", slug: "england_non_league_div_one_isthmian_north", enabled: true}
+  - {name: "Non League Div One - Isthmian South Central", id: 53, country: "England", slug: "england_non_league_div_one_isthmian_south_central", enabled: true}
+  - {name: "Non League Div One - Isthmian South East", id: 57, country: "England", slug: "england_non_league_div_one_isthmian_south_east", enabled: true}
+  - {name: "Non League Div One - Northern East", id: 932, country: "England", slug: "england_non_league_div_one_northern_east", enabled: true}
+  - {name: "Non League Div One - Northern Midlands", id: 55, country: "England", slug: "england_non_league_div_one_northern_midlands", enabled: true}
+  - {name: "Non League Div One - Northern West", id: 54, country: "England", slug: "england_non_league_div_one_northern_west", enabled: true}
+  - {name: "Non League Div One - Southern Central", id: 933, country: "England", slug: "england_non_league_div_one_southern_central", enabled: true}
+  - {name: "Non League Div One - Southern South", id: 56, country: "England", slug: "england_non_league_div_one_southern_south", enabled: true}
+  - {name: "Non League Premier - Isthmian", id: 58, country: "England", slug: "england_non_league_premier_isthmian", enabled: true}
+  - {name: "Non League Premier - Northern", id: 59, country: "England", slug: "england_non_league_premier_northern", enabled: true}
+  - {name: "Non League Premier - Southern Central", id: 931, country: "England", slug: "england_non_league_premier_southern_central", enabled: true}
+  - {name: "Non League Premier - Southern South", id: 60, country: "England", slug: "england_non_league_premier_southern_south", enabled: true}
+  - {name: "Premier League", id: 39, country: "England", slug: "england_premier_league", enabled: true}
+  - {name: "Premier League - Summer Series", id: 1022, country: "England", slug: "england_premier_league_summer_series", enabled: true}
+  - {name: "Premier League 2 Division One", id: 702, country: "England", slug: "england_premier_league_2_division_one", enabled: true}
+  - {name: "Professional Development League", id: 703, country: "England", slug: "england_professional_development_league", enabled: true}
+  # --- Estonia ---
+  - {name: "Esiliiga A", id: 328, country: "Estonia", slug: "estonia_esiliiga_a", enabled: true}
+  - {name: "Esiliiga B", id: 1126, country: "Estonia", slug: "estonia_esiliiga_b", enabled: true}
+  - {name: "Meistriliiga", id: 329, country: "Estonia", slug: "estonia_meistriliiga", enabled: true}
+  # --- Eswatini ---
+  - {name: "Premier League", id: 847, country: "Eswatini", slug: "eswatini_premier_league", enabled: true}
+  # --- Ethiopia ---
+  - {name: "Premier League", id: 363, country: "Ethiopia", slug: "ethiopia_premier_league", enabled: true}
+  # --- Faroe-Islands ---
+  - {name: "1. Deild", id: 366, country: "Faroe-Islands", slug: "faroe_islands_1_deild", enabled: true}
+  - {name: "Løgmanssteypid", id: 491, country: "Faroe-Islands", slug: "faroe_islands_løgmanssteypid", enabled: true}
+  - {name: "Meistaradeildin", id: 367, country: "Faroe-Islands", slug: "faroe_islands_meistaradeildin", enabled: true}
+  # --- Fiji ---
+  - {name: "National Football League", id: 376, country: "Fiji", slug: "fiji_national_football_league", enabled: true}
+  # --- Finland ---
+  - {name: "Kakkonen - Lohko A", id: 247, country: "Finland", slug: "finland_kakkonen_lohko_a", enabled: true}
+  - {name: "Kakkonen - Lohko B", id: 248, country: "Finland", slug: "finland_kakkonen_lohko_b", enabled: true}
+  - {name: "Kakkonen - Lohko C", id: 249, country: "Finland", slug: "finland_kakkonen_lohko_c", enabled: true}
+  - {name: "Kansallinen Liiga", id: 640, country: "Finland", slug: "finland_kansallinen_liiga", enabled: true}
+  - {name: "Veikkausliiga", id: 244, country: "Finland", slug: "finland_veikkausliiga", enabled: true}
+  - {name: "Ykkönen", id: 245, country: "Finland", slug: "finland_ykkönen", enabled: true}
+  - {name: "Ykköscup", id: 901, country: "Finland", slug: "finland_ykköscup", enabled: true}
+  - {name: "Ykkösliiga", id: 1087, country: "Finland", slug: "finland_ykkösliiga", enabled: true}
+  # --- France ---
+  - {name: "Coupe de France", id: 66, country: "France", slug: "france_coupe_de_france", enabled: true}
+  - {name: "Coupe de la Ligue", id: 65, country: "France", slug: "france_coupe_de_la_ligue", enabled: true}
+  - {name: "Feminine Division 1", id: 64, country: "France", slug: "france_feminine_division_1", enabled: true}
+  - {name: "Ligue 1", id: 61, country: "France", slug: "france_ligue_1", enabled: true}
+  - {name: "Ligue 2", id: 62, country: "France", slug: "france_ligue_2", enabled: true}
+  - {name: "Ligue 3", id: 63, country: "France", slug: "france_ligue_3", enabled: true}
+  - {name: "National 3 - Group E", id: 465, country: "France", slug: "france_national_3_group_e", enabled: true}
+  - {name: "National 3 - Group F", id: 466, country: "France", slug: "france_national_3_group_f", enabled: true}
+  - {name: "National 3 - Group G", id: 1029, country: "France", slug: "france_national_3_group_g", enabled: true}
+  - {name: "National 3 - Group H", id: 467, country: "France", slug: "france_national_3_group_h", enabled: true}
+  - {name: "National 3 - Group I", id: 468, country: "France", slug: "france_national_3_group_i", enabled: true}
+  - {name: "National 3 - Group J", id: 469, country: "France", slug: "france_national_3_group_j", enabled: true}
+  - {name: "National 3 - Group K", id: 470, country: "France", slug: "france_national_3_group_k", enabled: true}
+  - {name: "National 3 - Group L", id: 471, country: "France", slug: "france_national_3_group_l", enabled: true}
+  - {name: "National 3 - Group M", id: 472, country: "France", slug: "france_national_3_group_m", enabled: true}
+  - {name: "Trophée des Champions", id: 526, country: "France", slug: "france_trophée_des_champions", enabled: true}
+  # --- Gabon ---
+  - {name: "Championnat D1", id: 968, country: "Gabon", slug: "gabon_championnat_d1", enabled: true}
+  # --- Gambia ---
+  - {name: "GFA League", id: 845, country: "Gambia", slug: "gambia_gfa_league", enabled: true}
+  # --- Georgia ---
+  - {name: "Erovnuli Liga", id: 327, country: "Georgia", slug: "georgia_erovnuli_liga", enabled: true}
+  - {name: "Erovnuli Liga 2", id: 326, country: "Georgia", slug: "georgia_erovnuli_liga_2", enabled: true}
+  - {name: "Liga 3", id: 1104, country: "Georgia", slug: "georgia_liga_3", enabled: true}
+  # --- Germany ---
+  - {name: "2. Bundesliga", id: 79, country: "Germany", slug: "germany_2_bundesliga", enabled: true}
+  - {name: "3. Liga", id: 80, country: "Germany", slug: "germany_3_liga", enabled: true}
+  - {name: "Bundesliga", id: 78, country: "Germany", slug: "germany_bundesliga", enabled: true}
+  - {name: "DFB Pokal", id: 81, country: "Germany", slug: "germany_dfb_pokal", enabled: true}
+  - {name: "Oberliga - Baden-Württemberg", id: 753, country: "Germany", slug: "germany_oberliga_baden_württemberg", enabled: true}
+  - {name: "Oberliga - Bayern Nord", id: 938, country: "Germany", slug: "germany_oberliga_bayern_nord", enabled: true}
+  - {name: "Oberliga - Bayern Süd", id: 939, country: "Germany", slug: "germany_oberliga_bayern_süd", enabled: true}
+  - {name: "Oberliga - Bremen", id: 749, country: "Germany", slug: "germany_oberliga_bremen", enabled: true}
+  - {name: "Oberliga - Hamburg", id: 745, country: "Germany", slug: "germany_oberliga_hamburg", enabled: true}
+  - {name: "Oberliga - Hessen", id: 750, country: "Germany", slug: "germany_oberliga_hessen", enabled: true}
+  - {name: "Oberliga - Mittelrhein", id: 746, country: "Germany", slug: "germany_oberliga_mittelrhein", enabled: true}
+  - {name: "Oberliga - Niederrhein", id: 751, country: "Germany", slug: "germany_oberliga_niederrhein", enabled: true}
+  - {name: "Oberliga - Niedersachsen", id: 748, country: "Germany", slug: "germany_oberliga_niedersachsen", enabled: true}
+  - {name: "Oberliga - Nordost-Nord", id: 754, country: "Germany", slug: "germany_oberliga_nordost_nord", enabled: true}
+  - {name: "Oberliga - Nordost-Süd", id: 755, country: "Germany", slug: "germany_oberliga_nordost_süd", enabled: true}
+  - {name: "Oberliga - Rheinland-Pfalz / Saar", id: 752, country: "Germany", slug: "germany_oberliga_rheinland_pfalz_saar", enabled: true}
+  - {name: "Oberliga - Schleswig-Holstein", id: 744, country: "Germany", slug: "germany_oberliga_schleswig_holstein", enabled: true}
+  - {name: "Oberliga - Westfalen", id: 747, country: "Germany", slug: "germany_oberliga_westfalen", enabled: true}
+  # --- Ghana ---
+  - {name: "Division One League", id: 1196, country: "Ghana", slug: "ghana_division_one_league", enabled: true}
+  - {name: "Premier League", id: 570, country: "Ghana", slug: "ghana_premier_league", enabled: true}
+  # --- Gibraltar ---
+  - {name: "Premier Division", id: 758, country: "Gibraltar", slug: "gibraltar_premier_division", enabled: true}
+  # --- Greece ---
+  - {name: "Football League", id: 198, country: "Greece", slug: "greece_football_league", enabled: true}
+  - {name: "Gamma Ethniki - Group 1", id: 576, country: "Greece", slug: "greece_gamma_ethniki_group_1", enabled: true}
+  - {name: "Gamma Ethniki - Group 10", id: 694, country: "Greece", slug: "greece_gamma_ethniki_group_10", enabled: true}
+  - {name: "Gamma Ethniki - Group 2", id: 577, country: "Greece", slug: "greece_gamma_ethniki_group_2", enabled: true}
+  - {name: "Gamma Ethniki - Group 3", id: 578, country: "Greece", slug: "greece_gamma_ethniki_group_3", enabled: true}
+  - {name: "Gamma Ethniki - Group 4", id: 579, country: "Greece", slug: "greece_gamma_ethniki_group_4", enabled: true}
+  - {name: "Gamma Ethniki - Group 5", id: 580, country: "Greece", slug: "greece_gamma_ethniki_group_5", enabled: true}
+  - {name: "Gamma Ethniki - Group 6", id: 581, country: "Greece", slug: "greece_gamma_ethniki_group_6", enabled: true}
+  - {name: "Gamma Ethniki - Group 7", id: 582, country: "Greece", slug: "greece_gamma_ethniki_group_7", enabled: true}
+  - {name: "Gamma Ethniki - Group 8", id: 583, country: "Greece", slug: "greece_gamma_ethniki_group_8", enabled: true}
+  - {name: "Gamma Ethniki - Group 9", id: 693, country: "Greece", slug: "greece_gamma_ethniki_group_9", enabled: true}
+  - {name: "Super League 1", id: 197, country: "Greece", slug: "greece_super_league_1", enabled: true}
+  - {name: "Super League 2", id: 494, country: "Greece", slug: "greece_super_league_2", enabled: true}
+  # --- Grenada ---
+  - {name: "Premier Division", id: 1080, country: "Grenada", slug: "grenada_premier_division", enabled: true}
+  # --- Guadeloupe ---
+  - {name: "Division d'Honneur", id: 377, country: "Guadeloupe", slug: "guadeloupe_division_d_honneur", enabled: true}
+  # --- Guatemala ---
+  - {name: "Liga Nacional", id: 339, country: "Guatemala", slug: "guatemala_liga_nacional", enabled: true}
+  - {name: "Primera Division", id: 338, country: "Guatemala", slug: "guatemala_primera_division", enabled: true}
+  # --- Guinea ---
+  - {name: "Ligue 1", id: 378, country: "Guinea", slug: "guinea_ligue_1", enabled: true}
+  # --- Haiti ---
+  - {name: "Ligue Haïtienne", id: 379, country: "Haiti", slug: "haiti_ligue_haïtienne", enabled: true}
+  # --- Honduras ---
+  - {name: "Liga Nacional", id: 234, country: "Honduras", slug: "honduras_liga_nacional", enabled: true}
+  # --- Hong-Kong ---
+  - {name: "HKFA 1st Division", id: 381, country: "Hong-Kong", slug: "hong_kong_hkfa_1st_division", enabled: true}
+  - {name: "Premier League", id: 380, country: "Hong-Kong", slug: "hong_kong_premier_league", enabled: true}
+  - {name: "Senior Shield", id: 716, country: "Hong-Kong", slug: "hong_kong_senior_shield", enabled: true}
+  # --- Hungary ---
+  - {name: "Magyar Kupa", id: 273, country: "Hungary", slug: "hungary_magyar_kupa", enabled: true}
+  - {name: "NB I", id: 271, country: "Hungary", slug: "hungary_nb_i", enabled: true}
+  - {name: "NB II", id: 272, country: "Hungary", slug: "hungary_nb_ii", enabled: true}
+  - {name: "NB III - Northeast", id: 633, country: "Hungary", slug: "hungary_nb_iii_northeast", enabled: true}
+  - {name: "NB III - Northwest", id: 635, country: "Hungary", slug: "hungary_nb_iii_northwest", enabled: true}
+  - {name: "NB III - Southeast", id: 1023, country: "Hungary", slug: "hungary_nb_iii_southeast", enabled: true}
+  - {name: "NB III - Southwest", id: 634, country: "Hungary", slug: "hungary_nb_iii_southwest", enabled: true}
+  # --- Iceland ---
+  - {name: "1. Deild", id: 165, country: "Iceland", slug: "iceland_1_deild", enabled: true}
+  - {name: "2. Deild", id: 166, country: "Iceland", slug: "iceland_2_deild", enabled: true}
+  - {name: "Fotbolti.net Cup A", id: 815, country: "Iceland", slug: "iceland_fotbolti_net_cup_a", enabled: true}
+  - {name: "Úrvalsdeild", id: 164, country: "Iceland", slug: "iceland_úrvalsdeild", enabled: true}
+  # --- India ---
+  - {name: "Calcutta Premier Division", id: 1020, country: "India", slug: "india_calcutta_premier_division", enabled: true}
+  - {name: "I-League", id: 324, country: "India", slug: "india_i_league", enabled: true}
+  - {name: "I-League - 2nd Division", id: 717, country: "India", slug: "india_i_league_2nd_division", enabled: true}
+  - {name: "IFA Shield", id: 1201, country: "India", slug: "india_ifa_shield", enabled: true}
+  - {name: "Indian Super League", id: 323, country: "India", slug: "india_indian_super_league", enabled: true}
+  - {name: "Santosh Trophy", id: 325, country: "India", slug: "india_santosh_trophy", enabled: true}
+  # --- Indonesia ---
+  - {name: "League Cup Indonesia", id: 1250, country: "Indonesia", slug: "indonesia_league_cup_indonesia", enabled: true}
+  - {name: "Liga 1", id: 274, country: "Indonesia", slug: "indonesia_liga_1", enabled: true}
+  - {name: "Liga 2", id: 275, country: "Indonesia", slug: "indonesia_liga_2", enabled: true}
+  - {name: "Piala Indonesia", id: 718, country: "Indonesia", slug: "indonesia_piala_indonesia", enabled: true}
+  - {name: "Piala Presiden", id: 924, country: "Indonesia", slug: "indonesia_piala_presiden", enabled: true}
+  # --- Iran ---
+  - {name: "Azadegan League", id: 291, country: "Iran", slug: "iran_azadegan_league", enabled: true}
+  - {name: "Persian Gulf Pro League", id: 290, country: "Iran", slug: "iran_persian_gulf_pro_league", enabled: true}
+  # --- Iraq ---
+  - {name: "Iraqi League", id: 542, country: "Iraq", slug: "iraq_iraqi_league", enabled: true}
+  # --- Ireland ---
+  - {name: "First Division", id: 358, country: "Ireland", slug: "ireland_first_division", enabled: true}
+  - {name: "Premier Division", id: 357, country: "Ireland", slug: "ireland_premier_division", enabled: true}
+  # --- Israel ---
+  - {name: "Liga Alef", id: 496, country: "Israel", slug: "israel_liga_alef", enabled: true}
+  - {name: "Liga Leumit", id: 382, country: "Israel", slug: "israel_liga_leumit", enabled: true}
+  - {name: "Ligat Ha'al", id: 383, country: "Israel", slug: "israel_ligat_ha_al", enabled: true}
+  - {name: "Toto Cup Ligat Al", id: 385, country: "Israel", slug: "israel_toto_cup_ligat_al", enabled: true}
+  # --- Italy ---
+  - {name: "Campionato Primavera - 1", id: 705, country: "Italy", slug: "italy_campionato_primavera_1", enabled: true}
+  - {name: "Campionato Primavera - 2", id: 706, country: "Italy", slug: "italy_campionato_primavera_2", enabled: true}
+  - {name: "Coppa Italia", id: 137, country: "Italy", slug: "italy_coppa_italia", enabled: true}
+  - {name: "Coppa Italia Primavera", id: 704, country: "Italy", slug: "italy_coppa_italia_primavera", enabled: true}
+  - {name: "Coppa Italia Serie C", id: 891, country: "Italy", slug: "italy_coppa_italia_serie_c", enabled: true}
+  - {name: "Coppa Italia Serie D", id: 892, country: "Italy", slug: "italy_coppa_italia_serie_d", enabled: true}
+  - {name: "Serie A", id: 135, country: "Italy", slug: "italy_serie_a", enabled: true}
+  - {name: "Serie B", id: 136, country: "Italy", slug: "italy_serie_b", enabled: true}
+  - {name: "Serie C - Girone A", id: 138, country: "Italy", slug: "italy_serie_c_girone_a", enabled: true}
+  - {name: "Serie C - Girone B", id: 942, country: "Italy", slug: "italy_serie_c_girone_b", enabled: true}
+  - {name: "Serie C - Girone C", id: 943, country: "Italy", slug: "italy_serie_c_girone_c", enabled: true}
+  - {name: "Serie C - Supercoppa Lega Finals", id: 974, country: "Italy", slug: "italy_serie_c_supercoppa_lega_finals", enabled: true}
+  - {name: "Serie D - Championship Round", id: 999, country: "Italy", slug: "italy_serie_d_championship_round", enabled: true}
+  - {name: "Serie D - Girone A", id: 426, country: "Italy", slug: "italy_serie_d_girone_a", enabled: true}
+  - {name: "Serie D - Girone B", id: 427, country: "Italy", slug: "italy_serie_d_girone_b", enabled: true}
+  - {name: "Serie D - Girone C", id: 428, country: "Italy", slug: "italy_serie_d_girone_c", enabled: true}
+  - {name: "Serie D - Girone D", id: 429, country: "Italy", slug: "italy_serie_d_girone_d", enabled: true}
+  - {name: "Serie D - Girone E", id: 430, country: "Italy", slug: "italy_serie_d_girone_e", enabled: true}
+  - {name: "Serie D - Girone F", id: 431, country: "Italy", slug: "italy_serie_d_girone_f", enabled: true}
+  - {name: "Serie D - Girone G", id: 432, country: "Italy", slug: "italy_serie_d_girone_g", enabled: true}
+  - {name: "Serie D - Girone H", id: 433, country: "Italy", slug: "italy_serie_d_girone_h", enabled: true}
+  - {name: "Serie D - Girone I", id: 434, country: "Italy", slug: "italy_serie_d_girone_i", enabled: true}
+  # --- Ivory-Coast ---
+  - {name: "Ligue 1", id: 386, country: "Ivory-Coast", slug: "ivory_coast_ligue_1", enabled: true}
+  # --- Jamaica ---
+  - {name: "Premier League", id: 322, country: "Jamaica", slug: "jamaica_premier_league", enabled: true}
+  # --- Japan ---
+  - {name: "J1 League", id: 98, country: "Japan", slug: "japan_j1_league", enabled: true}
+  - {name: "J2 League", id: 99, country: "Japan", slug: "japan_j2_league", enabled: true}
+  - {name: "J2/J3 League", id: 1235, country: "Japan", slug: "japan_j2_j3_league", enabled: true}
+  - {name: "J3 League", id: 100, country: "Japan", slug: "japan_j3_league", enabled: true}
+  - {name: "Japan Football League", id: 497, country: "Japan", slug: "japan_japan_football_league", enabled: true}
+  - {name: "WE League", id: 854, country: "Japan", slug: "japan_we_league", enabled: true}
+  # --- Jordan ---
+  - {name: "League", id: 387, country: "Jordan", slug: "jordan_league", enabled: true}
+  # --- Kazakhstan ---
+  - {name: "1. Division", id: 388, country: "Kazakhstan", slug: "kazakhstan_1_division", enabled: true}
+  - {name: "Premier League", id: 389, country: "Kazakhstan", slug: "kazakhstan_premier_league", enabled: true}
+  # --- Kenya ---
+  - {name: "FKF Premier League", id: 276, country: "Kenya", slug: "kenya_fkf_premier_league", enabled: true}
+  - {name: "Super League", id: 277, country: "Kenya", slug: "kenya_super_league", enabled: true}
+  # --- Kosovo ---
+  - {name: "Liga E Pare", id: 1195, country: "Kosovo", slug: "kosovo_liga_e_pare", enabled: true}
+  - {name: "Superliga", id: 664, country: "Kosovo", slug: "kosovo_superliga", enabled: true}
+  # --- Kuwait ---
+  - {name: "Division 1", id: 331, country: "Kuwait", slug: "kuwait_division_1", enabled: true}
+  - {name: "Premier League", id: 330, country: "Kuwait", slug: "kuwait_premier_league", enabled: true}
+  # --- Kyrgyzstan ---
+  - {name: "Premier League", id: 569, country: "Kyrgyzstan", slug: "kyrgyzstan_premier_league", enabled: true}
+  # --- Laos ---
+  - {name: "Lao League", id: 647, country: "Laos", slug: "laos_lao_league", enabled: true}
+  # --- Latvia ---
+  - {name: "1. Liga", id: 364, country: "Latvia", slug: "latvia_1_liga", enabled: true}
+  - {name: "Virsliga", id: 365, country: "Latvia", slug: "latvia_virsliga", enabled: true}
+  # --- Lebanon ---
+  - {name: "Premier League", id: 390, country: "Lebanon", slug: "lebanon_premier_league", enabled: true}
+  # --- Lesotho ---
+  - {name: "Premier League", id: 962, country: "Lesotho", slug: "lesotho_premier_league", enabled: true}
+  # --- Liberia ---
+  - {name: "LFA First Division", id: 760, country: "Liberia", slug: "liberia_lfa_first_division", enabled: true}
+  # --- Libya ---
+  - {name: "Premier League", id: 584, country: "Libya", slug: "libya_premier_league", enabled: true}
+  # --- Lithuania ---
+  - {name: "1 Lyga", id: 361, country: "Lithuania", slug: "lithuania_1_lyga", enabled: true}
+  - {name: "A Lyga", id: 362, country: "Lithuania", slug: "lithuania_a_lyga", enabled: true}
+  # --- Luxembourg ---
+  - {name: "National Division", id: 261, country: "Luxembourg", slug: "luxembourg_national_division", enabled: true}
+  # --- Macao ---
+  - {name: "Primeira Divisão", id: 969, country: "Macao", slug: "macao_primeira_divisão", enabled: true}
+  # --- Macedonia ---
+  - {name: "First League", id: 371, country: "Macedonia", slug: "macedonia_first_league", enabled: true}
+  - {name: "Second League", id: 372, country: "Macedonia", slug: "macedonia_second_league", enabled: true}
+  # --- Malawi ---
+  - {name: "Super League", id: 391, country: "Malawi", slug: "malawi_super_league", enabled: true}
+  # --- Malaysia ---
+  - {name: "Premier League", id: 279, country: "Malaysia", slug: "malaysia_premier_league", enabled: true}
+  - {name: "Super League", id: 278, country: "Malaysia", slug: "malaysia_super_league", enabled: true}
+  # --- Maldives ---
+  - {name: "Dhivehi Premier League", id: 855, country: "Maldives", slug: "maldives_dhivehi_premier_league", enabled: true}
+  # --- Mali ---
+  - {name: "Première Division", id: 598, country: "Mali", slug: "mali_première_division", enabled: true}
+  # --- Malta ---
+  - {name: "Challenge League", id: 392, country: "Malta", slug: "malta_challenge_league", enabled: true}
+  - {name: "FA Trophy", id: 821, country: "Malta", slug: "malta_fa_trophy", enabled: true}
+  - {name: "Premier League", id: 393, country: "Malta", slug: "malta_premier_league", enabled: true}
+  # --- Mauritania ---
+  - {name: "Premier League", id: 762, country: "Mauritania", slug: "mauritania_premier_league", enabled: true}
+  # --- Mauritius ---
+  - {name: "Mauritian League", id: 763, country: "Mauritius", slug: "mauritius_mauritian_league", enabled: true}
+  # --- Mexico ---
+  - {name: "Campeón de Campeones", id: 857, country: "Mexico", slug: "mexico_campeón_de_campeones", enabled: true}
+  - {name: "Liga MX", id: 262, country: "Mexico", slug: "mexico_liga_mx", enabled: true}
+  - {name: "Liga MX Femenil", id: 673, country: "Mexico", slug: "mexico_liga_mx_femenil", enabled: true}
+  - {name: "Liga Premier Serie A", id: 722, country: "Mexico", slug: "mexico_liga_premier_serie_a", enabled: true}
+  - {name: "Liga Premier Serie B", id: 872, country: "Mexico", slug: "mexico_liga_premier_serie_b", enabled: true}
+  - {name: "Liga de Expansión MX", id: 263, country: "Mexico", slug: "mexico_liga_de_expansión_mx", enabled: true}
+  - {name: "Primera Premier", id: 1242, country: "Mexico", slug: "mexico_primera_premier", enabled: true}
+  # --- Moldova ---
+  - {name: "Cupa", id: 674, country: "Moldova", slug: "moldova_cupa", enabled: true}
+  - {name: "Liga 1", id: 395, country: "Moldova", slug: "moldova_liga_1", enabled: true}
+  - {name: "Super Liga", id: 394, country: "Moldova", slug: "moldova_super_liga", enabled: true}
+  # --- Mongolia ---
+  - {name: "Premier League", id: 764, country: "Mongolia", slug: "mongolia_premier_league", enabled: true}
+  # --- Montenegro ---
+  - {name: "First League", id: 355, country: "Montenegro", slug: "montenegro_first_league", enabled: true}
+  - {name: "Second League", id: 356, country: "Montenegro", slug: "montenegro_second_league", enabled: true}
+  # --- Morocco ---
+  - {name: "Botola 2", id: 201, country: "Morocco", slug: "morocco_botola_2", enabled: true}
+  - {name: "Botola Pro", id: 200, country: "Morocco", slug: "morocco_botola_pro", enabled: true}
+  # --- Myanmar ---
+  - {name: "National League", id: 588, country: "Myanmar", slug: "myanmar_national_league", enabled: true}
+  # --- Namibia ---
+  - {name: "Premier League", id: 409, country: "Namibia", slug: "namibia_premier_league", enabled: true}
+  # --- Nepal ---
+  - {name: "A Division", id: 590, country: "Nepal", slug: "nepal_a_division", enabled: true}
+  # --- Netherlands ---
+  - {name: "Derde Divisie", id: 92, country: "Netherlands", slug: "netherlands_derde_divisie", enabled: true}
+  - {name: "Derde Divisie - Sunday", id: 93, country: "Netherlands", slug: "netherlands_derde_divisie_sunday", enabled: true}
+  - {name: "Eerste Divisie", id: 89, country: "Netherlands", slug: "netherlands_eerste_divisie", enabled: true}
+  - {name: "Eredivisie", id: 88, country: "Netherlands", slug: "netherlands_eredivisie", enabled: true}
+  - {name: "KNVB Beker", id: 90, country: "Netherlands", slug: "netherlands_knvb_beker", enabled: true}
+  - {name: "Tweede Divisie", id: 492, country: "Netherlands", slug: "netherlands_tweede_divisie", enabled: true}
+  # --- New-Zealand ---
+  - {name: "National League - Central", id: 954, country: "New-Zealand", slug: "new_zealand_national_league_central", enabled: true}
+  - {name: "National League - Championship - Final", id: 1056, country: "New-Zealand", slug: "new_zealand_national_league_championship_final", enabled: true}
+  - {name: "National League - National", id: 955, country: "New-Zealand", slug: "new_zealand_national_league_national", enabled: true}
+  - {name: "National League - Northern", id: 956, country: "New-Zealand", slug: "new_zealand_national_league_northern", enabled: true}
+  - {name: "National League - Southern", id: 957, country: "New-Zealand", slug: "new_zealand_national_league_southern", enabled: true}
+  - {name: "Premiership", id: 280, country: "New-Zealand", slug: "new_zealand_premiership", enabled: true}
+  # --- Nicaragua ---
+  - {name: "Primera Division", id: 396, country: "Nicaragua", slug: "nicaragua_primera_division", enabled: true}
+  # --- Nigeria ---
+  - {name: "NPFL", id: 399, country: "Nigeria", slug: "nigeria_npfl", enabled: true}
+  # --- Northern-Ireland ---
+  - {name: "Championship", id: 407, country: "Northern-Ireland", slug: "northern_ireland_championship", enabled: true}
+  - {name: "Charity Shield", id: 1019, country: "Northern-Ireland", slug: "northern_ireland_charity_shield", enabled: true}
+  - {name: "Premier Intermediate League", id: 561, country: "Northern-Ireland", slug: "northern_ireland_premier_intermediate_league", enabled: true}
+  - {name: "Premiership", id: 408, country: "Northern-Ireland", slug: "northern_ireland_premiership", enabled: true}
+  # --- Norway ---
+  - {name: "1. Division", id: 104, country: "Norway", slug: "norway_1_division", enabled: true}
+  - {name: "2. Division - Group 1", id: 473, country: "Norway", slug: "norway_2_division_group_1", enabled: true}
+  - {name: "2. Division - Group 2", id: 474, country: "Norway", slug: "norway_2_division_group_2", enabled: true}
+  - {name: "3. Division - Girone 1", id: 774, country: "Norway", slug: "norway_3_division_girone_1", enabled: true}
+  - {name: "3. Division - Girone 2", id: 775, country: "Norway", slug: "norway_3_division_girone_2", enabled: true}
+  - {name: "3. Division - Girone 3", id: 776, country: "Norway", slug: "norway_3_division_girone_3", enabled: true}
+  - {name: "3. Division - Girone 4", id: 777, country: "Norway", slug: "norway_3_division_girone_4", enabled: true}
+  - {name: "3. Division - Girone 5", id: 778, country: "Norway", slug: "norway_3_division_girone_5", enabled: true}
+  - {name: "3. Division - Girone 6", id: 779, country: "Norway", slug: "norway_3_division_girone_6", enabled: true}
+  - {name: "Eliteserien", id: 103, country: "Norway", slug: "norway_eliteserien", enabled: true}
+  - {name: "NM Cupen", id: 105, country: "Norway", slug: "norway_nm_cupen", enabled: true}
+  - {name: "Toppserien", id: 725, country: "Norway", slug: "norway_toppserien", enabled: true}
+  # --- Oman ---
+  - {name: "Professional League", id: 406, country: "Oman", slug: "oman_professional_league", enabled: true}
+  # --- Pakistan ---
+  - {name: "Premier League", id: 868, country: "Pakistan", slug: "pakistan_premier_league", enabled: true}
+  # --- Palestine ---
+  - {name: "West Bank Premier League", id: 586, country: "Palestine", slug: "palestine_west_bank_premier_league", enabled: true}
+  # --- Panama ---
+  - {name: "Liga Panameña de Fútbol", id: 304, country: "Panama", slug: "panama_liga_panameña_de_fútbol", enabled: true}
+  # --- Paraguay ---
+  - {name: "Division Intermedia", id: 251, country: "Paraguay", slug: "paraguay_division_intermedia", enabled: true}
+  - {name: "Division Profesional - Apertura", id: 250, country: "Paraguay", slug: "paraguay_division_profesional_apertura", enabled: true}
+  - {name: "Division Profesional - Clausura", id: 252, country: "Paraguay", slug: "paraguay_division_profesional_clausura", enabled: true}
+  - {name: "Supercopa", id: 961, country: "Paraguay", slug: "paraguay_supercopa", enabled: true}
+  # --- Peru ---
+  - {name: "Primera División", id: 281, country: "Peru", slug: "peru_primera_división", enabled: true}
+  - {name: "Segunda División", id: 282, country: "Peru", slug: "peru_segunda_división", enabled: true}
+  - {name: "Supercopa", id: 558, country: "Peru", slug: "peru_supercopa", enabled: true}
+  # --- Philippines ---
+  - {name: "PFL", id: 765, country: "Philippines", slug: "philippines_pfl", enabled: true}
+  # --- Poland ---
+  - {name: "Ekstraklasa", id: 106, country: "Poland", slug: "poland_ekstraklasa", enabled: true}
+  - {name: "I Liga", id: 107, country: "Poland", slug: "poland_i_liga", enabled: true}
+  - {name: "II Liga - East", id: 109, country: "Poland", slug: "poland_ii_liga_east", enabled: true}
+  - {name: "III Liga - Group 1", id: 780, country: "Poland", slug: "poland_iii_liga_group_1", enabled: true}
+  - {name: "III Liga - Group 2", id: 781, country: "Poland", slug: "poland_iii_liga_group_2", enabled: true}
+  - {name: "III Liga - Group 3", id: 782, country: "Poland", slug: "poland_iii_liga_group_3", enabled: true}
+  - {name: "III Liga - Group 4", id: 783, country: "Poland", slug: "poland_iii_liga_group_4", enabled: true}
+  # --- Portugal ---
+  - {name: "Campeonato de Portugal Prio - Group E", id: 681, country: "Portugal", slug: "portugal_campeonato_de_portugal_prio_group_e", enabled: true}
+  - {name: "Campeonato de Portugal Prio - Group F", id: 682, country: "Portugal", slug: "portugal_campeonato_de_portugal_prio_group_f", enabled: true}
+  - {name: "Campeonato de Portugal Prio - Group G", id: 683, country: "Portugal", slug: "portugal_campeonato_de_portugal_prio_group_g", enabled: true}
+  - {name: "Campeonato de Portugal Prio - Group H", id: 684, country: "Portugal", slug: "portugal_campeonato_de_portugal_prio_group_h", enabled: true}
+  - {name: "Liga 3", id: 865, country: "Portugal", slug: "portugal_liga_3", enabled: true}
+  - {name: "Primeira Liga", id: 94, country: "Portugal", slug: "portugal_primeira_liga", enabled: true}
+  - {name: "Segunda Liga", id: 95, country: "Portugal", slug: "portugal_segunda_liga", enabled: true}
+  - {name: "Taça da Liga", id: 97, country: "Portugal", slug: "portugal_taça_da_liga", enabled: true}
+  - {name: "Taça de Portugal", id: 96, country: "Portugal", slug: "portugal_taça_de_portugal", enabled: true}
+  # --- Qatar ---
+  - {name: "Second Division", id: 306, country: "Qatar", slug: "qatar_second_division", enabled: true}
+  - {name: "Stars League", id: 305, country: "Qatar", slug: "qatar_stars_league", enabled: true}
+  # --- Romania ---
+  - {name: "Cupa României", id: 285, country: "Romania", slug: "romania_cupa_româniei", enabled: true}
+  - {name: "Liga 1 Feminin", id: 728, country: "Romania", slug: "romania_liga_1_feminin", enabled: true}
+  - {name: "Liga I", id: 283, country: "Romania", slug: "romania_liga_i", enabled: true}
+  - {name: "Liga II", id: 284, country: "Romania", slug: "romania_liga_ii", enabled: true}
+  - {name: "Liga III - Serie 1", id: 784, country: "Romania", slug: "romania_liga_iii_serie_1", enabled: true}
+  - {name: "Liga III - Serie 10", id: 793, country: "Romania", slug: "romania_liga_iii_serie_10", enabled: true}
+  - {name: "Liga III - Serie 2", id: 785, country: "Romania", slug: "romania_liga_iii_serie_2", enabled: true}
+  - {name: "Liga III - Serie 3", id: 786, country: "Romania", slug: "romania_liga_iii_serie_3", enabled: true}
+  - {name: "Liga III - Serie 4", id: 787, country: "Romania", slug: "romania_liga_iii_serie_4", enabled: true}
+  - {name: "Liga III - Serie 5", id: 788, country: "Romania", slug: "romania_liga_iii_serie_5", enabled: true}
+  - {name: "Liga III - Serie 6", id: 789, country: "Romania", slug: "romania_liga_iii_serie_6", enabled: true}
+  - {name: "Liga III - Serie 7", id: 790, country: "Romania", slug: "romania_liga_iii_serie_7", enabled: true}
+  - {name: "Liga III - Serie 8", id: 791, country: "Romania", slug: "romania_liga_iii_serie_8", enabled: true}
+  - {name: "Liga III - Serie 9", id: 792, country: "Romania", slug: "romania_liga_iii_serie_9", enabled: true}
+  # --- Russia ---
+  - {name: "First League", id: 236, country: "Russia", slug: "russia_first_league", enabled: true}
+  - {name: "Premier League", id: 235, country: "Russia", slug: "russia_premier_league", enabled: true}
+  - {name: "Second League - Final Four", id: 1251, country: "Russia", slug: "russia_second_league_final_four", enabled: true}
+  - {name: "Second League - Group 1", id: 651, country: "Russia", slug: "russia_second_league_group_1", enabled: true}
+  - {name: "Second League - Group 2", id: 652, country: "Russia", slug: "russia_second_league_group_2", enabled: true}
+  - {name: "Second League - Group 3", id: 650, country: "Russia", slug: "russia_second_league_group_3", enabled: true}
+  - {name: "Second League - Group 4", id: 653, country: "Russia", slug: "russia_second_league_group_4", enabled: true}
+  - {name: "Second League A - Division A Gold", id: 1025, country: "Russia", slug: "russia_second_league_a_division_a_gold", enabled: true}
+  - {name: "Second League A - Division A Silver", id: 1026, country: "Russia", slug: "russia_second_league_a_division_a_silver", enabled: true}
+  - {name: "Second League A - Spring Season Gold", id: 1061, country: "Russia", slug: "russia_second_league_a_spring_season_gold", enabled: true}
+  - {name: "Second League A - Spring Season Silver", id: 1064, country: "Russia", slug: "russia_second_league_a_spring_season_silver", enabled: true}
+  # --- Rwanda ---
+  - {name: "National Soccer League", id: 405, country: "Rwanda", slug: "rwanda_national_soccer_league", enabled: true}
+  # --- San-Marino ---
+  - {name: "Campionato", id: 404, country: "San-Marino", slug: "san_marino_campionato", enabled: true}
+  - {name: "Coppa Titano", id: 729, country: "San-Marino", slug: "san_marino_coppa_titano", enabled: true}
+  # --- Saudi-Arabia ---
+  - {name: "Division 1", id: 308, country: "Saudi-Arabia", slug: "saudi_arabia_division_1", enabled: true}
+  - {name: "Division 2", id: 309, country: "Saudi-Arabia", slug: "saudi_arabia_division_2", enabled: true}
+  - {name: "Pro League", id: 307, country: "Saudi-Arabia", slug: "saudi_arabia_pro_league", enabled: true}
+  # --- Scotland ---
+  - {name: "Championship", id: 180, country: "Scotland", slug: "scotland_championship", enabled: true}
+  - {name: "Football League - Championship", id: 992, country: "Scotland", slug: "scotland_football_league_championship", enabled: true}
+  - {name: "Football League - Highland League", id: 730, country: "Scotland", slug: "scotland_football_league_highland_league", enabled: true}
+  - {name: "Football League - Lowland League", id: 731, country: "Scotland", slug: "scotland_football_league_lowland_league", enabled: true}
+  - {name: "League One", id: 183, country: "Scotland", slug: "scotland_league_one", enabled: true}
+  - {name: "League Two", id: 184, country: "Scotland", slug: "scotland_league_two", enabled: true}
+  - {name: "Premiership", id: 179, country: "Scotland", slug: "scotland_premiership", enabled: true}
+  # --- Senegal ---
+  - {name: "Ligue 1", id: 403, country: "Senegal", slug: "senegal_ligue_1", enabled: true}
+  # --- Serbia ---
+  - {name: "Prva Liga", id: 287, country: "Serbia", slug: "serbia_prva_liga", enabled: true}
+  - {name: "Srpska Liga - Belgrade", id: 572, country: "Serbia", slug: "serbia_srpska_liga_belgrade", enabled: true}
+  - {name: "Srpska Liga - East", id: 574, country: "Serbia", slug: "serbia_srpska_liga_east", enabled: true}
+  - {name: "Srpska Liga - Vojvodina", id: 573, country: "Serbia", slug: "serbia_srpska_liga_vojvodina", enabled: true}
+  - {name: "Srpska Liga - West", id: 575, country: "Serbia", slug: "serbia_srpska_liga_west", enabled: true}
+  - {name: "Super Liga", id: 286, country: "Serbia", slug: "serbia_super_liga", enabled: true}
+  # --- Singapore ---
+  - {name: "Premier League", id: 368, country: "Singapore", slug: "singapore_premier_league", enabled: true}
+  # --- Slovakia ---
+  - {name: "2. liga", id: 506, country: "Slovakia", slug: "slovakia_2_liga", enabled: true}
+  - {name: "3. liga - Bratislava", id: 643, country: "Slovakia", slug: "slovakia_3_liga_bratislava", enabled: true}
+  - {name: "3. liga - Center", id: 646, country: "Slovakia", slug: "slovakia_3_liga_center", enabled: true}
+  - {name: "3. liga - East", id: 645, country: "Slovakia", slug: "slovakia_3_liga_east", enabled: true}
+  - {name: "3. liga - West", id: 644, country: "Slovakia", slug: "slovakia_3_liga_west", enabled: true}
+  - {name: "Super Liga", id: 332, country: "Slovakia", slug: "slovakia_super_liga", enabled: true}
+  # --- Slovenia ---
+  - {name: "1. SNL", id: 373, country: "Slovenia", slug: "slovenia_1_snl", enabled: true}
+  - {name: "2. SNL", id: 374, country: "Slovenia", slug: "slovenia_2_snl", enabled: true}
+  - {name: "3. SNL - East", id: 794, country: "Slovenia", slug: "slovenia_3_snl_east", enabled: true}
+  - {name: "3. SNL - West", id: 795, country: "Slovenia", slug: "slovenia_3_snl_west", enabled: true}
+  # --- Somalia ---
+  - {name: "Somali Premier League", id: 846, country: "Somalia", slug: "somalia_somali_premier_league", enabled: true}
+  # --- South-Africa ---
+  - {name: "1st Division", id: 289, country: "South-Africa", slug: "south_africa_1st_division", enabled: true}
+  - {name: "Diski Challenge", id: 734, country: "South-Africa", slug: "south_africa_diski_challenge", enabled: true}
+  - {name: "Diski Shield", id: 935, country: "South-Africa", slug: "south_africa_diski_shield", enabled: true}
+  - {name: "Premier Soccer League", id: 288, country: "South-Africa", slug: "south_africa_premier_soccer_league", enabled: true}
+  # --- South-Korea ---
+  - {name: "K League 1", id: 292, country: "South-Korea", slug: "south_korea_k_league_1", enabled: true}
+  - {name: "K League 2", id: 293, country: "South-Korea", slug: "south_korea_k_league_2", enabled: true}
+  - {name: "K3 League", id: 295, country: "South-Korea", slug: "south_korea_k3_league", enabled: true}
+  - {name: "K4 League", id: 1234, country: "South-Korea", slug: "south_korea_k4_league", enabled: true}
+  - {name: "WK-League", id: 660, country: "South-Korea", slug: "south_korea_wk_league", enabled: true}
+  # --- Spain ---
+  - {name: "La Liga", id: 140, country: "Spain", slug: "spain_la_liga", enabled: true}
+  - {name: "Primera División RFEF - Group 1", id: 435, country: "Spain", slug: "spain_primera_división_rfef_group_1", enabled: true}
+  - {name: "Primera División RFEF - Group 2", id: 436, country: "Spain", slug: "spain_primera_división_rfef_group_2", enabled: true}
+  - {name: "Primera División RFEF - Group 3", id: 437, country: "Spain", slug: "spain_primera_división_rfef_group_3", enabled: true}
+  - {name: "Primera División RFEF - Group 4", id: 438, country: "Spain", slug: "spain_primera_división_rfef_group_4", enabled: true}
+  - {name: "Primera División RFEF - Group 5", id: 692, country: "Spain", slug: "spain_primera_división_rfef_group_5", enabled: true}
+  - {name: "Segunda División", id: 141, country: "Spain", slug: "spain_segunda_división", enabled: true}
+  - {name: "Segunda División RFEF - Group 1", id: 875, country: "Spain", slug: "spain_segunda_división_rfef_group_1", enabled: true}
+  - {name: "Segunda División RFEF - Group 2", id: 876, country: "Spain", slug: "spain_segunda_división_rfef_group_2", enabled: true}
+  - {name: "Segunda División RFEF - Group 3", id: 877, country: "Spain", slug: "spain_segunda_división_rfef_group_3", enabled: true}
+  - {name: "Segunda División RFEF - Group 4", id: 878, country: "Spain", slug: "spain_segunda_división_rfef_group_4", enabled: true}
+  - {name: "Segunda División RFEF - Group 5", id: 879, country: "Spain", slug: "spain_segunda_división_rfef_group_5", enabled: true}
+  - {name: "Tercera División RFEF - Group 1", id: 439, country: "Spain", slug: "spain_tercera_división_rfef_group_1", enabled: true}
+  - {name: "Tercera División RFEF - Group 10", id: 448, country: "Spain", slug: "spain_tercera_división_rfef_group_10", enabled: true}
+  - {name: "Tercera División RFEF - Group 11", id: 449, country: "Spain", slug: "spain_tercera_división_rfef_group_11", enabled: true}
+  - {name: "Tercera División RFEF - Group 12", id: 450, country: "Spain", slug: "spain_tercera_división_rfef_group_12", enabled: true}
+  - {name: "Tercera División RFEF - Group 13", id: 451, country: "Spain", slug: "spain_tercera_división_rfef_group_13", enabled: true}
+  - {name: "Tercera División RFEF - Group 14", id: 452, country: "Spain", slug: "spain_tercera_división_rfef_group_14", enabled: true}
+  - {name: "Tercera División RFEF - Group 15", id: 453, country: "Spain", slug: "spain_tercera_división_rfef_group_15", enabled: true}
+  - {name: "Tercera División RFEF - Group 16", id: 454, country: "Spain", slug: "spain_tercera_división_rfef_group_16", enabled: true}
+  - {name: "Tercera División RFEF - Group 17", id: 455, country: "Spain", slug: "spain_tercera_división_rfef_group_17", enabled: true}
+  - {name: "Tercera División RFEF - Group 18", id: 456, country: "Spain", slug: "spain_tercera_división_rfef_group_18", enabled: true}
+  - {name: "Tercera División RFEF - Group 2", id: 440, country: "Spain", slug: "spain_tercera_división_rfef_group_2", enabled: true}
+  - {name: "Tercera División RFEF - Group 3", id: 441, country: "Spain", slug: "spain_tercera_división_rfef_group_3", enabled: true}
+  - {name: "Tercera División RFEF - Group 4", id: 442, country: "Spain", slug: "spain_tercera_división_rfef_group_4", enabled: true}
+  - {name: "Tercera División RFEF - Group 5", id: 443, country: "Spain", slug: "spain_tercera_división_rfef_group_5", enabled: true}
+  - {name: "Tercera División RFEF - Group 6", id: 444, country: "Spain", slug: "spain_tercera_división_rfef_group_6", enabled: true}
+  - {name: "Tercera División RFEF - Group 7", id: 445, country: "Spain", slug: "spain_tercera_división_rfef_group_7", enabled: true}
+  - {name: "Tercera División RFEF - Group 8", id: 446, country: "Spain", slug: "spain_tercera_división_rfef_group_8", enabled: true}
+  - {name: "Tercera División RFEF - Group 9", id: 447, country: "Spain", slug: "spain_tercera_división_rfef_group_9", enabled: true}
+  # --- Sudan ---
+  - {name: "Sudani Premier League", id: 402, country: "Sudan", slug: "sudan_sudani_premier_league", enabled: true}
+  # --- Surinam ---
+  - {name: "Eerste Divisie", id: 568, country: "Surinam", slug: "surinam_eerste_divisie", enabled: true}
+  # --- Sweden ---
+  - {name: "Allsvenskan", id: 113, country: "Sweden", slug: "sweden_allsvenskan", enabled: true}
+  - {name: "Damallsvenskan", id: 549, country: "Sweden", slug: "sweden_damallsvenskan", enabled: true}
+  - {name: "Division 2 - Norra Götaland", id: 592, country: "Sweden", slug: "sweden_division_2_norra_götaland", enabled: true}
+  - {name: "Division 2 - Norra Svealand", id: 593, country: "Sweden", slug: "sweden_division_2_norra_svealand", enabled: true}
+  - {name: "Division 2 - Norrland", id: 594, country: "Sweden", slug: "sweden_division_2_norrland", enabled: true}
+  - {name: "Division 2 - Södra Götaland", id: 597, country: "Sweden", slug: "sweden_division_2_södra_götaland", enabled: true}
+  - {name: "Division 2 - Södra Svealand", id: 595, country: "Sweden", slug: "sweden_division_2_södra_svealand", enabled: true}
+  - {name: "Division 2 - Västra Götaland", id: 596, country: "Sweden", slug: "sweden_division_2_västra_götaland", enabled: true}
+  - {name: "Elitettan", id: 736, country: "Sweden", slug: "sweden_elitettan", enabled: true}
+  - {name: "Ettan - Norra", id: 563, country: "Sweden", slug: "sweden_ettan_norra", enabled: true}
+  - {name: "Ettan - Södra", id: 564, country: "Sweden", slug: "sweden_ettan_södra", enabled: true}
+  - {name: "Superettan", id: 114, country: "Sweden", slug: "sweden_superettan", enabled: true}
+  - {name: "Svenska Cupen", id: 115, country: "Sweden", slug: "sweden_svenska_cupen", enabled: true}
+  # --- Switzerland ---
+  - {name: "1. Liga Classic - Group 1", id: 599, country: "Switzerland", slug: "switzerland_1_liga_classic_group_1", enabled: true}
+  - {name: "1. Liga Classic - Group 2", id: 600, country: "Switzerland", slug: "switzerland_1_liga_classic_group_2", enabled: true}
+  - {name: "1. Liga Classic - Group 3", id: 601, country: "Switzerland", slug: "switzerland_1_liga_classic_group_3", enabled: true}
+  - {name: "2. Liga Interregional - Group 1", id: 796, country: "Switzerland", slug: "switzerland_2_liga_interregional_group_1", enabled: true}
+  - {name: "2. Liga Interregional - Group 2", id: 797, country: "Switzerland", slug: "switzerland_2_liga_interregional_group_2", enabled: true}
+  - {name: "2. Liga Interregional - Group 3", id: 798, country: "Switzerland", slug: "switzerland_2_liga_interregional_group_3", enabled: true}
+  - {name: "2. Liga Interregional - Group 4", id: 799, country: "Switzerland", slug: "switzerland_2_liga_interregional_group_4", enabled: true}
+  - {name: "2. Liga Interregional - Group 5", id: 800, country: "Switzerland", slug: "switzerland_2_liga_interregional_group_5", enabled: true}
+  - {name: "2. Liga Interregional - Group 6", id: 801, country: "Switzerland", slug: "switzerland_2_liga_interregional_group_6", enabled: true}
+  - {name: "Challenge League", id: 208, country: "Switzerland", slug: "switzerland_challenge_league", enabled: true}
+  - {name: "Super League", id: 207, country: "Switzerland", slug: "switzerland_super_league", enabled: true}
+  # --- Syria ---
+  - {name: "Premier League", id: 425, country: "Syria", slug: "syria_premier_league", enabled: true}
+  # --- Tajikistan ---
+  - {name: "Vysshaya Liga", id: 571, country: "Tajikistan", slug: "tajikistan_vysshaya_liga", enabled: true}
+  # --- Tanzania ---
+  - {name: "Ligi kuu Bara", id: 567, country: "Tanzania", slug: "tanzania_ligi_kuu_bara", enabled: true}
+  # --- Thailand ---
+  - {name: "Thai Champions Cup", id: 873, country: "Thailand", slug: "thailand_thai_champions_cup", enabled: true}
+  - {name: "Thai League 1", id: 296, country: "Thailand", slug: "thailand_thai_league_1", enabled: true}
+  - {name: "Thai League 2", id: 297, country: "Thailand", slug: "thailand_thai_league_2", enabled: true}
+  # --- Togo ---
+  - {name: "Championnat National", id: 1084, country: "Togo", slug: "togo_championnat_national", enabled: true}
+  # --- Trinidad-And-Tobago ---
+  - {name: "Pro League", id: 591, country: "Trinidad-And-Tobago", slug: "trinidad_and_tobago_pro_league", enabled: true}
+  # --- Tunisia ---
+  - {name: "Ligue 1", id: 202, country: "Tunisia", slug: "tunisia_ligue_1", enabled: true}
+  - {name: "Ligue 2", id: 828, country: "Tunisia", slug: "tunisia_ligue_2", enabled: true}
+  # --- Turkey ---
+  - {name: "1. Lig", id: 204, country: "Turkey", slug: "turkey_1_lig", enabled: true}
+  - {name: "2. Lig", id: 205, country: "Turkey", slug: "turkey_2_lig", enabled: true}
+  - {name: "3. Lig - Group 1", id: 552, country: "Turkey", slug: "turkey_3_lig_group_1", enabled: true}
+  - {name: "3. Lig - Group 2", id: 553, country: "Turkey", slug: "turkey_3_lig_group_2", enabled: true}
+  - {name: "3. Lig - Group 3", id: 554, country: "Turkey", slug: "turkey_3_lig_group_3", enabled: true}
+  - {name: "3. Lig - Group 4", id: 1027, country: "Turkey", slug: "turkey_3_lig_group_4", enabled: true}
+  - {name: "Süper Lig", id: 203, country: "Turkey", slug: "turkey_süper_lig", enabled: true}
+  - {name: "Türkiye Kupası", id: 206, country: "Turkey", slug: "turkey_türkiye_kupası", enabled: true}
+  # --- Turkmenistan ---
+  - {name: "Ýokary Liga", id: 636, country: "Turkmenistan", slug: "turkmenistan_ýokary_liga", enabled: true}
+  # --- USA ---
+  - {name: "MLS All-Star", id: 866, country: "USA", slug: "usa_mls_all_star", enabled: true}
+  - {name: "MLS Next Pro", id: 909, country: "USA", slug: "usa_mls_next_pro", enabled: true}
+  - {name: "Major League Soccer", id: 253, country: "USA", slug: "usa_major_league_soccer", enabled: true}
+  - {name: "NISA", id: 523, country: "USA", slug: "usa_nisa", enabled: true}
+  - {name: "NPSL", id: 1118, country: "USA", slug: "usa_npsl", enabled: true}
+  - {name: "USL Championship", id: 255, country: "USA", slug: "usa_usl_championship", enabled: true}
+  - {name: "USL League One", id: 489, country: "USA", slug: "usa_usl_league_one", enabled: true}
+  - {name: "USL League Two", id: 256, country: "USA", slug: "usa_usl_league_two", enabled: true}
+  - {name: "USL Super League", id: 1130, country: "USA", slug: "usa_usl_super_league", enabled: true}
+  - {name: "USL W League", id: 1117, country: "USA", slug: "usa_usl_w_league", enabled: true}
+  - {name: "WPSL", id: 1116, country: "USA", slug: "usa_wpsl", enabled: true}
+  # --- Uganda ---
+  - {name: "Premier League", id: 585, country: "Uganda", slug: "uganda_premier_league", enabled: true}
+  # --- Ukraine ---
+  - {name: "Druha Liga", id: 336, country: "Ukraine", slug: "ukraine_druha_liga", enabled: true}
+  - {name: "Persha Liga", id: 334, country: "Ukraine", slug: "ukraine_persha_liga", enabled: true}
+  - {name: "Premier League", id: 333, country: "Ukraine", slug: "ukraine_premier_league", enabled: true}
+  - {name: "Premier League", id: 870, country: "Ukraine", slug: "ukraine_premier_league", enabled: true}
+  # --- United-Arab-Emirates ---
+  - {name: "Division 1", id: 303, country: "United-Arab-Emirates", slug: "united_arab_emirates_division_1", enabled: true}
+  - {name: "Pro League", id: 301, country: "United-Arab-Emirates", slug: "united_arab_emirates_pro_league", enabled: true}
+  # --- Uruguay ---
+  - {name: "Primera División", id: 268, country: "Uruguay", slug: "uruguay_primera_división", enabled: true}
+  - {name: "Primera División - Clausura", id: 270, country: "Uruguay", slug: "uruguay_primera_división_clausura", enabled: true}
+  - {name: "Segunda División", id: 269, country: "Uruguay", slug: "uruguay_segunda_división", enabled: true}
+  - {name: "Super Copa", id: 842, country: "Uruguay", slug: "uruguay_super_copa", enabled: true}
+  # --- Uzbekistan ---
+  - {name: "Pro League A", id: 1075, country: "Uzbekistan", slug: "uzbekistan_pro_league_a", enabled: true}
+  - {name: "Super League", id: 369, country: "Uzbekistan", slug: "uzbekistan_super_league", enabled: true}
+  # --- Venezuela ---
+  - {name: "Primera División", id: 299, country: "Venezuela", slug: "venezuela_primera_división", enabled: true}
+  - {name: "Segunda División", id: 300, country: "Venezuela", slug: "venezuela_segunda_división", enabled: true}
+  - {name: "Supercopa", id: 1181, country: "Venezuela", slug: "venezuela_supercopa", enabled: true}
+  # --- Vietnam ---
+  - {name: "V.League 1", id: 340, country: "Vietnam", slug: "vietnam_v_league_1", enabled: true}
+  - {name: "V.League 2", id: 637, country: "Vietnam", slug: "vietnam_v_league_2", enabled: true}
+  # --- Wales ---
+  - {name: "FAW Championship", id: 111, country: "Wales", slug: "wales_faw_championship", enabled: true}
+  - {name: "Premier League", id: 110, country: "Wales", slug: "wales_premier_league", enabled: true}
+  # --- World ---
+  - {name: "AFC Challenge League", id: 1132, country: "World", slug: "world_afc_challenge_league", enabled: true}
+  - {name: "AFC Champions League Elite", id: 17, country: "World", slug: "world_afc_champions_league_elite", enabled: true}
+  - {name: "AFC Champions League Two", id: 18, country: "World", slug: "world_afc_champions_league_two", enabled: true}
+  - {name: "AGCFF Gulf Champions League", id: 1162, country: "World", slug: "world_agcff_gulf_champions_league", enabled: true}
+  - {name: "ASEAN Championship", id: 24, country: "World", slug: "world_asean_championship", enabled: true}
+  - {name: "ASEAN Club Championship", id: 1129, country: "World", slug: "world_asean_club_championship", enabled: true}
+  - {name: "Africa Cup of Nations", id: 6, country: "World", slug: "world_africa_cup_of_nations", enabled: true}
+  - {name: "African Football League", id: 1043, country: "World", slug: "world_african_football_league", enabled: true}
+  - {name: "African Nations Championship", id: 19, country: "World", slug: "world_african_nations_championship", enabled: true}
+  - {name: "All Africa Games", id: 1072, country: "World", slug: "world_all_africa_games", enabled: true}
+  - {name: "Arab Club Champions Cup", id: 768, country: "World", slug: "world_arab_club_champions_cup", enabled: true}
+  - {name: "Asian Games", id: 803, country: "World", slug: "world_asian_games", enabled: true}
+  - {name: "CAC Games", id: 1016, country: "World", slug: "world_cac_games", enabled: true}
+  - {name: "CAF Champions League", id: 12, country: "World", slug: "world_caf_champions_league", enabled: true}
+  - {name: "CONCACAF Caribbean Club Championship", id: 856, country: "World", slug: "world_concacaf_caribbean_club_championship", enabled: true}
+  - {name: "CONCACAF Caribbean Club Shield", id: 534, country: "World", slug: "world_concacaf_caribbean_club_shield", enabled: true}
+  - {name: "CONCACAF Champions League", id: 16, country: "World", slug: "world_concacaf_champions_league", enabled: true}
+  - {name: "CONCACAF League", id: 767, country: "World", slug: "world_concacaf_league", enabled: true}
+  - {name: "CONCACAF Nations League", id: 536, country: "World", slug: "world_concacaf_nations_league", enabled: true}
+  - {name: "CONCACAF Series", id: 1207, country: "World", slug: "world_concacaf_series", enabled: true}
+  - {name: "CONCACAF W Champions Cup", id: 1136, country: "World", slug: "world_concacaf_w_champions_cup", enabled: true}
+  - {name: "CONMEBOL - Pre-Olympic Tournament", id: 1060, country: "World", slug: "world_conmebol_pre_olympic_tournament", enabled: true}
+  - {name: "CONMEBOL - UEFA Finalissima", id: 913, country: "World", slug: "world_conmebol_uefa_finalissima", enabled: true}
+  - {name: "CONMEBOL Libertadores", id: 13, country: "World", slug: "world_conmebol_libertadores", enabled: true}
+  - {name: "CONMEBOL Recopa", id: 541, country: "World", slug: "world_conmebol_recopa", enabled: true}
+  - {name: "CONMEBOL Sudamericana", id: 11, country: "World", slug: "world_conmebol_sudamericana", enabled: true}
+  - {name: "COTIF Tournament", id: 940, country: "World", slug: "world_cotif_tournament", enabled: true}
+  - {name: "Central American and Caribbean Games", id: 1237, country: "World", slug: "world_central_american_and_caribbean_games", enabled: true}
+  - {name: "EAFF E-1 Football Championship", id: 23, country: "World", slug: "world_eaff_e_1_football_championship", enabled: true}
+  - {name: "Euro Championship", id: 4, country: "World", slug: "world_euro_championship", enabled: true}
+  - {name: "FIFA Club World Cup - Play-In", id: 1186, country: "World", slug: "world_fifa_club_world_cup_play_in", enabled: true}
+  - {name: "FIFA Series", id: 1222, country: "World", slug: "world_fifa_series", enabled: true}
+  - {name: "Friendlies", id: 10, country: "World", slug: "world_friendlies", enabled: true}
+  - {name: "Friendlies Clubs", id: 667, country: "World", slug: "world_friendlies_clubs", enabled: true}
+  - {name: "Gulf Cup of Nations", id: 25, country: "World", slug: "world_gulf_cup_of_nations", enabled: true}
+  - {name: "International Champions Cup", id: 26, country: "World", slug: "world_international_champions_cup", enabled: true}
+  - {name: "Islamic Solidarity Games", id: 941, country: "World", slug: "world_islamic_solidarity_games", enabled: true}
+  - {name: "Kings World Cup Nations", id: 1213, country: "World", slug: "world_kings_world_cup_nations", enabled: true}
+  - {name: "Mediterranean Games", id: 919, country: "World", slug: "world_mediterranean_games", enabled: true}
+  - {name: "OFC Champions League", id: 27, country: "World", slug: "world_ofc_champions_league", enabled: true}
+  - {name: "OFC Pro League", id: 1214, country: "World", slug: "world_ofc_pro_league", enabled: true}
+  - {name: "Olympics Men", id: 480, country: "World", slug: "world_olympics_men", enabled: true}
+  - {name: "Pacific Games", id: 770, country: "World", slug: "world_pacific_games", enabled: true}
+  - {name: "Pan American Games", id: 1045, country: "World", slug: "world_pan_american_games", enabled: true}
+  - {name: "Premier League Asia Trophy", id: 769, country: "World", slug: "world_premier_league_asia_trophy", enabled: true}
+  - {name: "SAFF Championship", id: 28, country: "World", slug: "world_saff_championship", enabled: true}
+  - {name: "Serie Rio De La Plata", id: 1216, country: "World", slug: "world_serie_rio_de_la_plata", enabled: true}
+  - {name: "Southeast Asian Games", id: 911, country: "World", slug: "world_southeast_asian_games", enabled: true}
+  - {name: "Tournoi Maurice Revello", id: 914, country: "World", slug: "world_tournoi_maurice_revello", enabled: true}
+  - {name: "UAE-Qatar - Super Shield", id: 1089, country: "World", slug: "world_uae_qatar_super_shield", enabled: true}
+  - {name: "UEFA - CONMEBOL - Club Challenge", id: 1024, country: "World", slug: "world_uefa_conmebol_club_challenge", enabled: true}
+  - {name: "UEFA Champions League", id: 2, country: "World", slug: "world_uefa_champions_league", enabled: true}
+  - {name: "UEFA Europa Conference League", id: 848, country: "World", slug: "world_uefa_europa_conference_league", enabled: true}
+  - {name: "UEFA Europa League", id: 3, country: "World", slug: "world_uefa_europa_league", enabled: true}
+  - {name: "UEFA Nations League", id: 5, country: "World", slug: "world_uefa_nations_league", enabled: true}
+  # --- Yemen ---
+  - {name: "Yemeni League", id: 1079, country: "Yemen", slug: "yemen_yemeni_league", enabled: true}
+  # --- Zambia ---
+  - {name: "Super League", id: 400, country: "Zambia", slug: "zambia_super_league", enabled: true}
+  # --- Zimbabwe ---
+  - {name: "Premier Soccer League", id: 401, country: "Zimbabwe", slug: "zimbabwe_premier_soccer_league", enabled: true}
+
+settings:
+  max_matches_per_league: 50
+  min_history_matches: 100
+  max_stale_days: 150          # refuse to predict from data older than this
+  history_seasons: 4
+  request_delay: 0.25
+
+# ------------------------------------------------------------------
+# Betting rules. These protect you; loosening them raises your risk.
+# bankroll = money you can afford to LOSE completely. Never savings.
+# ------------------------------------------------------------------
+betting:
+  bankroll: 100.0
+  min_edge: 0.06
+  model_weight: 0.3
+  kelly_fraction: 0.20
+  max_stake_pct: 0.015
+  max_daily_exposure_pct: 0.05
+  min_odds: 1.40
+  max_odds: 4.00
